@@ -45,7 +45,7 @@ def _can_encode(s):
         return False
 
 
-UNICODE = _can_encode("♥✦✧·█▄▀▌╭╮╰╯─│╗╔╝╚═║")
+UNICODE = _can_encode("♥✦✧·•≈█▄▀▌╭╮╰╯─│╗╔╝╚═║")
 
 if UNICODE:
     HEART, HEART_TXT, DOT, CURSOR = "♥", "♥", "·", "▌"
